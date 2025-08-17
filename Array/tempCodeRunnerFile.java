@@ -1,0 +1,1 @@
+ArrayList<Integer> arr=new ArrayList<>(6);
